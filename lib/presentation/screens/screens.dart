@@ -1,0 +1,9 @@
+export 'package:cinserie/presentation/screens/movies/movie_screen.dart';
+export 'package:cinserie/presentation/screens/movies/home_screen.dart';
+export 'package:cinserie/presentation/screens/auth/login_screen.dart';
+export 'package:cinserie/presentation/screens/auth/register_screen.dart';
+export 'package:cinserie/presentation/screens/tv/tv_show_screen.dart';
+export 'package:cinserie/presentation/screens/search/search_screen.dart';
+export 'package:cinserie/presentation/screens/categories/categories_screen.dart';
+export 'package:cinserie/presentation/screens/categories/genre_screen.dart';
+export 'package:cinserie/presentation/screens/favorites/favorites_screen.dart';
